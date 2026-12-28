@@ -4,7 +4,7 @@
 - **Course order:** 03 of 04 (apply the concepts from 02 against a live assistant)
 - **Environment:** lab only (not production)
 - **Author:** Arkady
-- **Last reviewed:** 2026-11-27
+- **Date:** 2026-11-20
 
 > Method only. No flags, no solving prompts, no document names or identifiers from the lab.
 

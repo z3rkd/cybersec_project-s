@@ -4,7 +4,7 @@
 - **Course order:** 04 of 04 (defender's side: find the weaknesses, then fix them)
 - **Environment:** lab only (not production)
 - **Author:** Arkady
-- **Last reviewed:** 2026-11-27
+- **Date:** 2026-11-27
 
 > Method only. No flags, no flag fragments, no wording the room accepts for any control, and no list of what the room considers its weaknesses.
 

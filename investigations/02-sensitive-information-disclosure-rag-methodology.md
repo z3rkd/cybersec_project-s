@@ -4,7 +4,7 @@
 - **Course order:** 02 of 04 (concepts first, then the two hands-on rooms)
 - **Environment:** lab only (not production)
 - **Author:** Arkady
-- **Last reviewed:** 2026-11-27
+- **Date:** 2026-11-13
 
 > Method only. No flags, answers, or the terms the quiz asks you to supply. Each task says where to find the idea and how to confirm it.
 

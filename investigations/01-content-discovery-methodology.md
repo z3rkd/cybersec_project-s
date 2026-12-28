@@ -4,7 +4,7 @@
 - **Course order:** 01 of 04 (recon thinking is also the attacker pattern you will later spot in web logs)
 - **Environment:** lab only (not production)
 - **Author:** Arkady
-- **Last reviewed:** 2026-11-27
+- **Date:** 2026-11-06
 
 > Method only. No flags, answers, or values the room asks you to find.
 
