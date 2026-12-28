@@ -17,6 +17,7 @@ I'm Arkady Farberov, an IT Help Desk and entry-level SOC Analyst candidate based
 | `investigations/` | Room walkthroughs and incident-style write-ups from lab investigations (TryHackMe rooms, SOC Simulator, capstones). Methodology and reasoning only — no flags or answer keys. Start with [`investigations/README.md`](investigations/README.md) for the course-ordered index. |
 | `detections/` | KQL and Splunk SPL queries, mapped to MITRE ATT&CK, written against **lab or placeholder data**. |
 | `templates/` | Incident-report, room-walkthrough, and detection templates used for new write-ups. |
+| `projects/` | Built projects, including [Local LLM & Multi-Agent AI Automation Lab](projects/ai-automation-and-local-llm-lab.md) |
 | `home-lab/` | Notes on any home or cloud lab (Sentinel, Defender, Splunk, etc.). Keep credentials out. |
 | `security-plus-notes/` | Personal Security+ (SY0-701) study notes, keyed to official exam objectives. |
 | `bug-bounty/` | Sanitized write-ups of findings **after** the disclosure window. No live exploit steps, no customer data. |
