@@ -8,7 +8,7 @@ This repository is a public portfolio. It is **not** a dump of TryHackMe answers
 - In progress: CompTIA Security+ (SY0-701)
 - Later (optional): TryHackMe SAL1, Microsoft SC-200
 
-Replace this paragraph with a short, specific intro in your own words before you push the repo. Add a LinkedIn URL if you want.
+I'm Arkady Farberov, an IT Help Desk and entry-level SOC Analyst candidate based in Cape Coral, FL (trilingual: English, Russian, Spanish), currently building hands-on experience with Microsoft Azure, Microsoft Sentinel, Wireshark, and AI/RAG security labs. Connect with me on [LinkedIn](https://www.linkedin.com/in/arkady-f-42b037122).
 
 ## What's in here
 

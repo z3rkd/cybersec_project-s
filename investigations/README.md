@@ -6,12 +6,12 @@ New walkthroughs use `templates/room-walkthrough.md`; incident-style write-ups u
 
 ## Completed walkthroughs
 
-| # | Walkthrough | Path |
-| --- | --- | --- |
-| 01 | [Content Discovery](01-content-discovery-methodology.md) | Web / recon foundation |
-| 02 | [Sensitive Information Disclosure (RAG)](02-sensitive-information-disclosure-rag-methodology.md) | AI Security |
-| 03 | [UnIndexed](03-unindexed-rag-boundary-testing-methodology.md) | AI Security |
-| 04 | [Lockdown](04-lockdown-rag-hardening-methodology.md) | AI Security |
+| # | Date | Walkthrough | Path |
+| --- | --- | --- | --- |
+| 01 | 2026-11-06 | [Content Discovery](01-content-discovery-methodology.md) | Web / recon foundation |
+| 02 | 2026-11-13 | [Sensitive Information Disclosure (RAG)](02-sensitive-information-disclosure-rag-methodology.md) | AI Security |
+| 03 | 2026-11-20 | [UnIndexed](03-unindexed-rag-boundary-testing-methodology.md) | AI Security |
+| 04 | 2026-11-27 | [Lockdown](04-lockdown-rag-hardening-methodology.md) | AI Security |
 
 ## Course-ordered placeholders (to be written as each module is revisited)
 
